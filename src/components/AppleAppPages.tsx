@@ -271,7 +271,7 @@ export function AppleAppPrivacyView({ app }: { app: AppleAppDefinition }) {
                 </a>
               </li>
               <li>Phone: 416-837-2344</li>
-              <li>Address: 1908 15 Greenview Ave</li>
+              <li>Address: 120 Kenneth Rogers Cres, East Gwillimbury, ON, Canada L9N0S2</li>
               <li>
                 General Site Privacy Policy:{' '}
                 <Link href="/privacy" className="text-teal-600 hover:underline">

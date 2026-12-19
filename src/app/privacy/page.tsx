@@ -97,7 +97,7 @@ const PrivacyPage = () => {
           <ul className="list-disc pl-5 space-y-2">
             <li>Email: edward.wong@eklab.xyz</li>
             <li>Phone: 416-837-2344</li>
-            <li>Address: 1908 15 Greenview Ave</li>
+            <li>Address: 120 Kenneth Rogers Cres, East Gwillimbury, ON, Canada L9N0S2</li>
           </ul>
         </div>
       </div>

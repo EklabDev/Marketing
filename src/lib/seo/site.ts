@@ -9,9 +9,10 @@ export const SITE_URL =
 export const SITE_EMAIL = 'edward.wong@eklab.xyz'
 export const SITE_PHONE = '416-837-2344'
 export const SITE_ADDRESS = {
-  streetAddress: '1908 15 Greenview Ave',
-  addressLocality: 'Toronto',
+  streetAddress: '120 Kenneth Rogers Cres',
+  addressLocality: 'East Gwillimbury',
   addressRegion: 'ON',
+  postalCode: 'L9N0S2',
   addressCountry: 'CA',
 } as const
 

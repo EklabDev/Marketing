@@ -341,6 +341,6 @@ export const FAQ_ITEMS = [
   {
     question: 'How can I contact EKLab?',
     answer:
-      'You can reach us by phone at 416-837-2344, by email at edward.wong@eklab.xyz, or by visiting our office at 1908 15 Greenview Ave. You can also use the contact form on our website for general inquiries.',
+      'You can reach us by phone at 416-837-2344, by email at edward.wong@eklab.xyz, or by visiting our office at 120 Kenneth Rogers Cres, East Gwillimbury, ON, Canada L9N0S2. You can also use the contact form on our website for general inquiries.',
   },
 ]
