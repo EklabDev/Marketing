@@ -175,14 +175,14 @@ export const SEO_PAGES: SeoPageDefinition[] = [
     path: '/products',
     title: `Open Source Products & Apps | ${SITE_NAME}`,
     description:
-      'Explore EKLab public macOS and iOS apps, open-source standards, TypeScript libraries, and developer tools including EvenBetterSnap, iOS Traffic Inspector, OpenDagger, EKTools, Altman, and more.',
+      'Explore EKLab public macOS and iOS apps, open-source standards, TypeScript libraries, and developer tools including PaneLink, iOS Traffic Inspector, OpenDagger, EKTools, Altman, and more.',
     focusKeyphrase: 'open source TypeScript libraries',
     headings: ['h2:Products', 'h3:Apps & Tools', 'h3:Libraries'],
     contentHtml: `
       <h2>Products</h2>
       <p>Explore our public apps, open-source standards, libraries, and developer tools built by EKLab.</p>
       <h3>Apps &amp; Tools</h3>
-      <p>EvenBetterSnap, iOS Traffic Inspector, EKTools, EKTools Image Backend, OpenDagger, Altman, BetterThanCopilot, FTMRSAViewer, VibeQuiz, VectorClient, Weaviate Collections Explorer, Android Ad Blocker, Receipt Scanner, EKMBTI, jdkvm, and hictopswapper.</p>
+      <p>PaneLink, iOS Traffic Inspector, EKTools, EKTools Image Backend, OpenDagger, Altman, BetterThanCopilot, FTMRSAViewer, VibeQuiz, VectorClient, Weaviate Collections Explorer, Android Ad Blocker, Receipt Scanner, EKMBTI, jdkvm, and hictopswapper.</p>
       <h3>Libraries</h3>
       <p>@eklabdev/regexid, @eklabdev/loggerts4, @eklabdev/blingts4, @eklabdev/gochan, @eklabdev/bling, @eklabdev/dotjson, @eklabdev/superset, @eklabdev/logger, @eklabdev/dfsm, and @eklabdev/fix-swift-forge provide utilities for pattern generation, logging, concurrency, durable state machines, financial messaging, and data manipulation.</p>
     `,

@@ -93,7 +93,7 @@ export const PRODUCT_LIBRARIES: ProductItem[] = [
 
 export const PRODUCT_TOOLS: ProductItem[] = [
   {
-    name: 'EvenBetterSnap',
+    name: 'PaneLink',
     url: 'https://github.com/EklabDev/EvenBetterSnapTool',
     description:
       'A native macOS menu bar window manager with linked pane resizing, portrait monitor row layouts, a per-display layout island and saved grid overlay, and Snap Assist.',

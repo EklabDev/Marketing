@@ -40,7 +40,7 @@ export interface AppleAppDefinition {
 export const APPLE_APPS: AppleAppDefinition[] = [
   {
     slug: 'evenbettersnap',
-    name: 'EvenBetterSnap',
+    name: 'PaneLink',
     subtitle: 'Native macOS Menu Bar Window Manager',
     platform: 'macOS',
     minimumOs: 'macOS 13 Ventura or later (Apple silicon & Intel)',
@@ -48,7 +48,7 @@ export const APPLE_APPS: AppleAppDefinition[] = [
     githubUrl: 'https://github.com/EklabDev/EvenBetterSnapTool',
     issuesUrl: 'https://github.com/EklabDev/EvenBetterSnapTool/issues',
     summary:
-      'EvenBetterSnap is a lightweight native macOS menu bar window manager designed for multi-window productivity and portrait displays. Snap windows to halves, quarters, or custom grids, resize adjacent snapped windows together with linked splitters, and save layouts per display.',
+      'PaneLink is a lightweight native macOS menu bar window manager designed for multi-window productivity and portrait displays. Snap windows to halves, quarters, or custom grids, resize adjacent snapped windows together with linked splitters, and save layouts per display.',
     features: [
       {
         title: 'Linked Window Resizing',
@@ -80,36 +80,36 @@ export const APPLE_APPS: AppleAppDefinition[] = [
       {
         name: 'Accessibility (macOS Privacy & Security)',
         reason:
-          'Required by macOS so EvenBetterSnap can read window positions and move or resize windows of other applications when you snap or drag divider handles.',
+          'Required by macOS so PaneLink can read window positions and move or resize windows of other applications when you snap or drag divider handles.',
       },
     ],
     privacy: {
       lastUpdated: 'December 19, 2026',
       summary:
-        'EvenBetterSnap does not collect, store, transmit, or sell any personal data. All window management operates 100% locally on your Mac.',
+        'PaneLink does not collect, store, transmit, or sell any personal data. All window management operates 100% locally on your Mac.',
       dataCollection:
-        'EvenBetterSnap collects zero personal data, zero usage analytics, zero crash telemetry, and includes no third-party advertising or tracking SDKs.',
+        'PaneLink collects zero personal data, zero usage analytics, zero crash telemetry, and includes no third-party advertising or tracking SDKs.',
       localStorage:
         'Your saved display layouts, custom grid configurations, and app preferences are stored exclusively on your device using standard macOS UserDefaults.',
       networkUsage:
-        'EvenBetterSnap does not transmit any data over the network and does not require an internet connection to function. It never requests Screen Recording permission and never captures screenshots or window pixel contents.',
+        'PaneLink does not transmit any data over the network and does not require an internet connection to function. It never requests Screen Recording permission and never captures screenshots or window pixel contents.',
       dataDeletion:
         'You can clear saved per-display layouts at any time from the menu bar (Saved Layouts → Clear / Clear All). Uninstalling the app and removing its preferences file removes all locally stored settings.',
     },
     support: {
       setupSteps: [
-        'Launch EvenBetterSnap from your Applications folder; its icon will appear in the macOS menu bar.',
+        'Launch PaneLink from your Applications folder; its icon will appear in the macOS menu bar.',
         'When prompted on first launch, grant Accessibility access in System Settings → Privacy & Security → Accessibility.',
         'Drag any window to a screen edge, corner, or the top center of a display to snap it into place.',
       ],
       faqs: [
         {
-          question: 'Why does EvenBetterSnap ask for Accessibility permission?',
+          question: 'Why does PaneLink ask for Accessibility permission?',
           answer:
-            'macOS requires Accessibility permission for any window manager to inspect window frames and move or resize windows belonging to other apps. EvenBetterSnap does not read text input or capture screen content.',
+            'macOS requires Accessibility permission for any window manager to inspect window frames and move or resize windows belonging to other apps. PaneLink does not read text input or capture screen content.',
         },
         {
-          question: 'Does EvenBetterSnap require Screen Recording permission?',
+          question: 'Does PaneLink require Screen Recording permission?',
           answer:
             'No. Snap Assist displays application icons and window titles only, so Screen Recording permission is never requested.',
         },
@@ -121,7 +121,7 @@ export const APPLE_APPS: AppleAppDefinition[] = [
         {
           question: 'How do I report a bug or request a feature?',
           answer:
-            'Email us at edward.wong@eklab.xyz or open an issue on the EvenBetterSnap GitHub repository with your macOS version and display setup.',
+            'Email us at edward.wong@eklab.xyz or open an issue on the PaneLink GitHub repository with your macOS version and display setup.',
         },
       ],
     },
