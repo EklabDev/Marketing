@@ -173,35 +173,54 @@ export const SEO_PAGES: SeoPageDefinition[] = [
   {
     id: 'products',
     path: '/products',
-    title: `Open Source Products & Tools | ${SITE_NAME}`,
+    title: `Open Source Products & Apps | ${SITE_NAME}`,
     description:
-      'Explore EKLab open-source standards, TypeScript libraries, and developer tools including OpenDagger, EKTools, logging, concurrency, and more.',
+      'Explore EKLab public macOS and iOS apps, open-source standards, TypeScript libraries, and developer tools including EvenBetterSnap, iOS Traffic Inspector, OpenDagger, EKTools, Altman, and more.',
     focusKeyphrase: 'open source TypeScript libraries',
-    headings: ['h2:Products', 'h3:Tools', 'h3:Libraries'],
+    headings: ['h2:Products', 'h3:Apps & Tools', 'h3:Libraries'],
     contentHtml: `
-      <h2>Our Products</h2>
-      <p>Discover EKLab open-source libraries and developer tools built for modern TypeScript and JavaScript workflows.</p>
-      <h3>Open Source Libraries</h3>
-      <p>@eklabdev/regexid, @eklabdev/loggerts4, @eklabdev/blingts4, @eklabdev/gochan, @eklabdev/bling, @eklabdev/dotjson, @eklabdev/superset, @eklabdev/logger, and @eklabdev/fix-swift-forge provide utilities for pattern generation, logging, concurrency, financial messaging, and data manipulation.</p>
-      <h3>Tools</h3>
-      <p>EKTools, Weaviate Collections Explorer, VectorClient, OpenDagger, Booth Inventory, Receipt Scanner, jdkvm, VibeQuiz, Android Ad Blocker, iOS Traffic Inspector, and hictopswapper cover transformations, vector search, database design, inventory, receipts, JDKs, pull-request quizzes, on-device traffic rules, and 3D print plate swaps.</p>
+      <h2>Products</h2>
+      <p>Explore our public apps, open-source standards, libraries, and developer tools built by EKLab.</p>
+      <h3>Apps &amp; Tools</h3>
+      <p>EvenBetterSnap, iOS Traffic Inspector, EKTools, EKTools Image Backend, OpenDagger, Altman, BetterThanCopilot, FTMRSAViewer, VibeQuiz, VectorClient, Weaviate Collections Explorer, Android Ad Blocker, Receipt Scanner, EKMBTI, jdkvm, and hictopswapper.</p>
+      <h3>Libraries</h3>
+      <p>@eklabdev/regexid, @eklabdev/loggerts4, @eklabdev/blingts4, @eklabdev/gochan, @eklabdev/bling, @eklabdev/dotjson, @eklabdev/superset, @eklabdev/logger, @eklabdev/dfsm, and @eklabdev/fix-swift-forge provide utilities for pattern generation, logging, concurrency, durable state machines, financial messaging, and data manipulation.</p>
     `,
-    internalLinks: ['/software', '/contact'],
+    internalLinks: [
+      '/software',
+      '/contact',
+      '/products/evenbettersnap',
+      '/products/evenbettersnap/privacy',
+      '/products/evenbettersnap/support',
+      '/products/ios-traffic-inspector',
+      '/products/ios-traffic-inspector/privacy',
+      '/products/ios-traffic-inspector/support',
+    ],
     externalLinks: [
+      'https://github.com/EklabDev/EvenBetterSnapTool',
+      'https://github.com/EklabDev/iOSWebProxyFilter',
       'https://opendagger.eklab.xyz',
       'https://ektool.eklab.xyz',
-      'https://github.com/EklabDev/alternative-hictopswapper',
-      'https://github.com/EklabDev/vectorclient',
+      'https://github.com/EklabDev/EKtools-image',
+      'https://github.com/EklabDev/altman',
+      'https://github.com/EklabDev/BetterThanCopilot',
+      'https://github.com/EklabDev/FTMRSAViewer',
       'https://github.com/EklabDev/vibequiz',
+      'https://github.com/EklabDev/vectorclient',
       'https://github.com/EklabDev/weviateview',
+      'https://github.com/EklabDev/AndroidAdBlocker',
+      'https://github.com/EklabDev/receipt-n8n',
+      'https://github.com/EklabDev/EKMBTI',
       'https://github.com/EklabDev/jdkvm',
+      'https://github.com/EklabDev/alternative-hictopswapper',
+      'https://github.com/EklabDev/dfsm',
+      'https://github.com/EklabDev/FixSwiftForge',
       'https://www.npmjs.com/package/@eklabdev/regexid',
-      'https://www.npmjs.com/package/@eklabdev/dfsm',
     ],
     priority: 0.8,
     changeFrequency: 'weekly',
     includeInSitemap: true,
-    wordCount: 160,
+    wordCount: 190,
   },
   {
     id: 'faq',

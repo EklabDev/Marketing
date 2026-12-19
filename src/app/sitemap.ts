@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { toNextSitemap } from '@power-seo/sitemap'
+import { getAppleAppStaticPaths } from '@/lib/apple-apps'
 import { SEO_PAGES, SITE_URL } from '@/lib/seo'
 import { listPageMetadata } from '@/lib/seo/store'
 
@@ -15,5 +16,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: page.priority,
     }))
 
-  return toNextSitemap(urls, SITE_URL) as MetadataRoute.Sitemap
+  const appUrls = getAppleAppStaticPaths().map((loc) => ({
+    loc,
+    changefreq: 'monthly' as const,
+    priority: loc.endsWith('/privacy') || loc.endsWith('/support') ? 0.5 : 0.7,
+  }))
+
+  return toNextSitemap([...urls, ...appUrls], SITE_URL) as MetadataRoute.Sitemap
 }
